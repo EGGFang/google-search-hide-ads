@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Google Search: Hide Ads"
+  },
+  "extShortName": {
+    "message": "Hide Google Ads"
+  },
+  "extDescription": {
+    "message": "Hides sponsored results and product ads on Google Search. Regular results and free product listings stay."
+  }
+}

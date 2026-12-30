@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Google 搜尋－隱藏廣告"
+  },
+  "extShortName": {
+    "message": "Google 隱藏廣告"
+  },
+  "extDescription": {
+    "message": "在 Google 搜尋結果頁隱藏贊助網站與商品廣告，保留自然搜尋結果與一般商品。"
+  }
+}

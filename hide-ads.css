@@ -1,0 +1,33 @@
+/* Dedicated search-ad sections, including late inserts and collapsed ads. */
+#tads,
+#tadsb,
+#bottomads:has(> #tadsb:only-child),
+div[data-section-type="ads"],
+div[data-text-ad],
+div[data-ads-title="1"],
+section[aria-label="Sponsored results" i],
+section[aria-label="贊助商搜尋結果"],
+[role="region"][aria-label="Sponsored results" i],
+[role="region"][aria-label="贊助商搜尋結果"] {
+  display: none !important;
+}
+
+/* Product ads can sit next to free listings in the same shopping results. */
+#pla_top,
+#pla_bottom,
+div[data-pla="1"],
+div[data-id^="CarouselPLA-"],
+div[data-id^="SinglePLA-"],
+div[data-is-ad="1"],
+div[data-is-promoted="true"],
+.commercial-unit-desktop-rhs:not(.mnr-c),
+:is(.commercial-unit-desktop-top, .commercial-unit-mobile-top):has(> [data-pla="1"]:only-child),
+.sh-dgr__grid-result:has(a:is([href^="/aclk?"], [href^="https://www.google.com/aclk?"], [href^="https://www.googleadservices.com/pagead/aclk?"])),
+section[aria-label="Sponsored products" i],
+section[aria-label="贊助商品"],
+section[aria-label="贊助商商品"],
+[role="region"][aria-label="Sponsored products" i],
+[role="region"][aria-label="贊助商品"],
+[role="region"][aria-label="贊助商商品"] {
+  display: none !important;
+}
